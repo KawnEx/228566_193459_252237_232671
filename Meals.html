@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Selection | Culinary Haven</title>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="home.html" class="logo">Culinary <span>Haven</span></a>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Meals.html" class="active">Meals</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="page-title">Gourmet Dining Selection</h1>
+        <p class="page-subtitle">Choose your desired culinary specialties below and confirm your selections to complete the request.</p>
+
+        <div class="table-responsive">
+            <table class="meals-table" id="meals-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Gourmet Specialty</th>
+                        <th>Pricing</th>
+                        <th>Additional Info</th>
+                        <th>Add</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="meal-row">
+                        <td>SF-001</td>
+                        <td>Ribeye Steak</td>
+                        <td data-price="28.00">$28.00</td>
+                        <td>
+                            <button class="toggle-details-btn" data-id="sf001">Show Details</button>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="select-checkbox" data-id="sf001">
+                        </td>
+                    </tr>
+                    <tr class="meal-details-row" id="details-sf001" style="display: none;">
+                        <td colspan="5">
+                            <div class="meal-details-container" style="display: flex; gap: 2.5rem; align-items: flex-start; padding: 2rem;">
+                                <img src="images/meal1.png" alt="Ribeye Steak" class="meal-details-image" style="width: 240px; height: 180px; object-fit: cover; border-radius: 12px;">
+                                <div class="meal-details-info" style="flex: 1;">
+                                    <h4 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--text-main);">Signature Ribeye Steak</h4>
+                                    <div style="margin-bottom: 0.35rem; color: var(--text-main);"><strong>Cuisine:</strong> American</div>
+                                    <div style="margin-bottom: 1rem; color: var(--text-main);"><strong>Food Classification:</strong> Meat Specialty</div>
+                                    
+                                    <div style="margin-bottom: 1.25rem;">
+                                        <strong style="color: var(--text-main);">Ingredients:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 Ribeye Steak (USDA Prime)</li>
+                                            <li>A few fresh rosemary leaves, finely chopped</li>
+                                            <li>1 teaspoon of table salt</li>
+                                            <li>1 teaspoon of freshly ground black pepper</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div>
+                                        <strong style="color: var(--text-main);">Sauce & Garnish:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 tablespoon of melted butter</li>
+                                            <li>3 garlic cloves, peeled and minced</li>
+                                            <li>1 fresh red pepper, deseeded and sliced thinly</li>
+                                            <li>A few sprigs of fresh thyme</li>
+                                            <li>2 soft mushrooms, chopped</li>
+                                            <li>1/2 squeezed fresh lemon</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="meal-row">
+                        <td>SF-002</td>
+                        <td>Grilled Tiger Prawns</td>
+                        <td data-price="34.00">$34.00</td>
+                        <td>
+                            <button class="toggle-details-btn" data-id="sf002">Show Details</button>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="select-checkbox" data-id="sf002">
+                        </td>
+                    </tr>
+                    <tr class="meal-details-row" id="details-sf002" style="display: none;">
+                        <td colspan="5">
+                            <div class="meal-details-container" style="display: flex; gap: 2.5rem; align-items: flex-start; padding: 2rem;">
+                                <img src="images/meal2.png" alt="Grilled Tiger Prawns" class="meal-details-image" style="width: 240px; height: 180px; object-fit: cover; border-radius: 12px;">
+                                <div class="meal-details-info" style="flex: 1;">
+                                    <h4 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--text-main);">Exquisite Grilled Prawns</h4>
+                                    <div style="margin-bottom: 0.35rem; color: var(--text-main);"><strong>Cuisine:</strong> Seafood</div>
+                                    <div style="margin-bottom: 1rem; color: var(--text-main);"><strong>Food Classification:</strong> Seafood Specialty</div>
+                                    
+                                    <div style="margin-bottom: 1.25rem;">
+                                        <strong style="color: var(--text-main);">Ingredients:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>4 Jumbo tiger prawns, washed and cleaned</li>
+                                            <li>A few fresh oregano leaves, finely chopped</li>
+                                            <li>1 teaspoon of table salt</li>
+                                            <li>1 teaspoon of ground black pepper</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div>
+                                        <strong style="color: var(--text-main);">Sauce:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 tablespoon of extra virgin olive oil</li>
+                                            <li>3 garlic cloves, peeled and finely sliced</li>
+                                            <li>1 fresh red pepper, deseeded and cut into thin slices</li>
+                                            <li>A few sprigs of fresh rosemary</li>
+                                            <li>6 soft fresh tomatoes, finely chopped</li>
+                                            <li>1/2 squeezed fresh lemon</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="meal-row">
+                        <td>SF-003</td>
+                        <td>Lamb Biryani</td>
+                        <td data-price="26.50">$26.50</td>
+                        <td>
+                            <button class="toggle-details-btn" data-id="sf003">Show Details</button>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="select-checkbox" data-id="sf003">
+                        </td>
+                    </tr>
+                    <tr class="meal-details-row" id="details-sf003" style="display: none;">
+                        <td colspan="5">
+                            <div class="meal-details-container" style="display: flex; gap: 2.5rem; align-items: flex-start; padding: 2rem;">
+                                <img src="images/meal3.png" alt="Lamb Biryani" class="meal-details-image" style="width: 240px; height: 180px; object-fit: cover; border-radius: 12px;">
+                                <div class="meal-details-info" style="flex: 1;">
+                                    <h4 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--text-main);">Aromatic Lamb Biryani</h4>
+                                    <div style="margin-bottom: 0.35rem; color: var(--text-main);"><strong>Cuisine:</strong> Indian</div>
+                                    <div style="margin-bottom: 1rem; color: var(--text-main);"><strong>Food Classification:</strong> Grain & Meat Dish</div>
+                                    
+                                    <div style="margin-bottom: 1.25rem;">
+                                        <strong style="color: var(--text-main);">Ingredients:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>250g premium cut lamb pieces</li>
+                                            <li>A few fresh mint leaves, finely chopped</li>
+                                            <li>1 teaspoon of coarse sea salt</li>
+                                            <li>1 teaspoon of cracked pepper</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div>
+                                        <strong style="color: var(--text-main);">Sauce & Spice Base:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 tablespoon of pure ghee</li>
+                                            <li>3 crushed garlic cloves and ginger</li>
+                                            <li>1 fresh green chili, deseeded and diced</li>
+                                            <li>A few strands of authentic saffron</li>
+                                            <li>4 spoons of fresh yogurt</li>
+                                            <li>1/2 fresh lime squeezed</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="meal-row">
+                        <td>SF-004</td>
+                        <td>Caesar Salad</td>
+                        <td data-price="14.00">$14.00</td>
+                        <td>
+                            <button class="toggle-details-btn" data-id="sf004">Show Details</button>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="select-checkbox" data-id="sf004">
+                        </td>
+                    </tr>
+                    <tr class="meal-details-row" id="details-sf004" style="display: none;">
+                        <td colspan="5">
+                            <div class="meal-details-container" style="display: flex; gap: 2.5rem; align-items: flex-start; padding: 2rem;">
+                                <img src="images/meal4.png" alt="Caesar Salad" class="meal-details-image" style="width: 240px; height: 180px; object-fit: cover; border-radius: 12px;">
+                                <div class="meal-details-info" style="flex: 1;">
+                                    <h4 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--text-main);">Classic Caesar Salad</h4>
+                                    <div style="margin-bottom: 0.35rem; color: var(--text-main);"><strong>Cuisine:</strong> Italian</div>
+                                    <div style="margin-bottom: 1rem; color: var(--text-main);"><strong>Food Classification:</strong> Appetizer</div>
+                                    
+                                    <div style="margin-bottom: 1.25rem;">
+                                        <strong style="color: var(--text-main);">Ingredients:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 head of crisp romaine lettuce, chopped</li>
+                                            <li>A few leaves of wild arugula</li>
+                                            <li>1 teaspoon of sea salt flakes</li>
+                                            <li>1 teaspoon of black peppercorn</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div>
+                                        <strong style="color: var(--text-main);">Dressing:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 tablespoon of creamy Caesar dressing</li>
+                                            <li>3 garlic cloves, peeled and pureed</li>
+                                            <li>1/2 cup of crunchy toasted croutons</li>
+                                            <li>A few sprigs of fresh parsley</li>
+                                            <li>3 shavings of parmesan cheese</li>
+                                            <li>1/2 squeezed fresh lemon</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr class="meal-row">
+                        <td>SF-005</td>
+                        <td>Tiramisu Cake</td>
+                        <td data-price="12.50">$12.50</td>
+                        <td>
+                            <button class="toggle-details-btn" data-id="sf005">Show Details</button>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="select-checkbox" data-id="sf005">
+                        </td>
+                    </tr>
+                    <tr class="meal-details-row" id="details-sf005" style="display: none;">
+                        <td colspan="5">
+                            <div class="meal-details-container" style="display: flex; gap: 2.5rem; align-items: flex-start; padding: 2rem;">
+                                <img src="images/meal5.png" alt="Tiramisu Cake" class="meal-details-image" style="width: 240px; height: 180px; object-fit: cover; border-radius: 12px;">
+                                <div class="meal-details-info" style="flex: 1;">
+                                    <h4 style="margin-bottom: 0.5rem; font-size: 1.4rem; color: var(--text-main);">Sweet Tiramisu Cake</h4>
+                                    <div style="margin-bottom: 0.35rem; color: var(--text-main);"><strong>Cuisine:</strong> Italian</div>
+                                    <div style="margin-bottom: 1rem; color: var(--text-main);"><strong>Food Classification:</strong> Dessert</div>
+                                    
+                                    <div style="margin-bottom: 1.25rem;">
+                                        <strong style="color: var(--text-main);">Ingredients:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>12 classic Italian ladyfingers</li>
+                                            <li>A few drops of pure vanilla extract</li>
+                                            <li>1 teaspoon of sugar crystals</li>
+                                            <li>1 teaspoon of fine espresso powder</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div>
+                                        <strong style="color: var(--text-main);">Topping & Custard:</strong>
+                                        <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.4rem;">
+                                            <li>1 tablespoon of strong coffee syrup</li>
+                                            <li>3 spoons of mascarpone cheese</li>
+                                            <li>1 dusting of pure cocoa powder</li>
+                                            <li>A few chocolate shavings</li>
+                                            <li>2 cups of whipped cream</li>
+                                            <li>1/2 teaspoon of lemon zest</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="text-align: right; margin-bottom: 2rem;">
+            <button class="btn" id="continue-btn" disabled>Proceed to Details</button>
+        </div>
+
+        <div id="order-form-section" class="form-section" style="display: none;">
+            <h2 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 0.5rem;">Submit Your Information</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem; font-weight: 300;">Complete the fields. Only the National ID is required to submit the form.</p>
+
+            <form id="order-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="full-name">Full Legal Name</label>
+                        <input type="text" id="full-name" placeholder="Example: John Doe">
+                        <span class="error-msg" id="full-name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="national-id">National Identifier (11 Digits)</label>
+                        <input type="text" id="national-id" placeholder="Example: 01011112222" maxlength="11">
+                        <span class="error-msg" id="national-id-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="text" id="dob" placeholder="Example: 25-12-1995">
+                        <span class="error-msg" id="dob-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="text" id="mobile" placeholder="Example: 0931234567" maxlength="10">
+                        <span class="error-msg" id="mobile-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Personal Email Address</label>
+                        <input type="email" id="email" placeholder="Example: your-name@email.com">
+                        <span class="error-msg" id="email-error"></span>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 2.5rem;">
+                    <button type="submit" class="btn" style="padding: 0.85rem 3rem;">Confirm Details</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <div id="summary-overlay" class="summary-overlay">
+        <div class="summary-modal">
+            <div class="summary-header">
+                <h3>Request Summary Confirmation</h3>
+                <p>Your details and finalized balance</p>
+            </div>
+
+            <div class="summary-content" id="summary-items-container">
+            </div>
+
+            <div class="summary-footer">
+                <button class="btn" id="close-summary-btn">Close Summary</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Culinary Haven. All Rights Reserved. Course: Web Application Design and Development.</p>
+    </footer>
+
+    <script src="myFunctions.js"></script>
+</body>
+
+</html>
